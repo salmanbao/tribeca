@@ -11,4 +11,4 @@ tribeca/
 test/src
 .tscache
 tribeca.json
-.vscode
+config.bat
